@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://www.movapp.cz
+
+# Sitemaps
+Sitemap: https://www.movapp.cz/sitemap.xml
